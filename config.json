@@ -44,11 +44,11 @@
   },
 
   "apiDomains": [
-    { "tag": "备份线路", "base": "https://https://tvbox-api-backup-6de.pages.dev/tvbox/" }
+    { "tag": "备份线路", "base": "https://tvbox-api-backup-6de.pages.dev/tvbox/" }
   ],
 
   "liveDomains": [
-    { "tag": "备份线路", "base": "https://https://tvbox-api-backup-6de.pages.dev/tvbox/live/" }
+    { "tag": "备份线路", "base": "https://tvbox-api-backup-6de.pages.dev/tvbox/live/" }
   ],
 
   "apiWeights": {
@@ -76,7 +76,7 @@
 
   "liveAggregate": {
     "title": "海量直播聚合多线路专用接口",
-    "url": "https://https://tvbox-api-backup-6de.pages.dev/tvbox/海量直播聚合接口.json"
+    "url": "https://tvbox-api-backup-6de.pages.dev/tvbox/海量直播聚合接口.json"
   },
 
   "downloadSources": [
